@@ -31,10 +31,10 @@
 
 
 
-## `food_styles`
+## `styles`
 | **column name** | **type** | **details**           |
 |-----------------|----------|-----------------------|
-| `restaurant_id` | integer  | not null, foreign key |
+| `id`            | integer  | not null, primary key |
 | `style`         | string   | not null, unique      |
 * index on style, unique: true
 
@@ -48,3 +48,10 @@
 
 * belongs_to user
 * belongs_to restaurant
+
+## restaurant_styles
+| **column name** | **type** | **details**           |
+|-----------------|----------|-----------------------|
+| `restaurant_id` | integer  | not null, foreign key |
+| `style_id`      | integer  | not null, foreign key |
+* join table linking a restaurant to a style
