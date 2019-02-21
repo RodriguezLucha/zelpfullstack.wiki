@@ -11,8 +11,9 @@
 
 * index on email, unique: true
 * index on session_token, unique: true
+* has_many reviews
 
-## `restaurant`
+## `restaurants`
 
 | **column name** | **type** | **details**           |
 |-----------------|----------|-----------------------|
@@ -26,9 +27,24 @@
 | `average_stars` | float    |                       |
 | `price_range`   | float    | not null              |
 
-## `Food Style`
+* has_many reviews
+
+
+
+## `food_styles`
 | **column name** | **type** | **details**           |
 |-----------------|----------|-----------------------|
 | `restaurant_id` | integer  | not null, foreign key |
 | `style`         | string   | not null, unique      |
 * index on style, unique: true
+
+## `reviews`
+| **column name** | **type** | **details**           |
+|-----------------|----------|-----------------------|
+| `restaurant_id` | integer  | not null, foreign key |
+| `user_id`       | integer  | not null, foreign key |
+| `num_stars`     | integer  | not null              |
+| `content`       | text     | not null              |
+
+* belongs_to user
+* belongs_to restaurant
