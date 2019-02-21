@@ -24,8 +24,8 @@
 | `address`       | string   | not null              |
 | `city`          | string   | not null              |
 | `website`       | string   |                       |
-| `average_stars` | float    |                       |
-| `price_range`   | float    | not null              |
+| `average_stars` | string   |                       |
+| `price_range`   | string   | not null              |
 
 * has_many reviews
 
