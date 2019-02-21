@@ -41,6 +41,7 @@
 ## `reviews`
 | **column name** | **type** | **details**           |
 |-----------------|----------|-----------------------|
+| `id`            | integer  | not null, primary key |
 | `restaurant_id` | integer  | not null, foreign key |
 | `user_id`       | integer  | not null, foreign key |
 | `num_stars`     | integer  | not null              |
@@ -52,6 +53,7 @@
 ## restaurant_styles
 | **column name** | **type** | **details**           |
 |-----------------|----------|-----------------------|
+| `id`            | integer  | not null, primary key |
 | `restaurant_id` | integer  | not null, foreign key |
 | `style_id`      | integer  | not null, foreign key |
 * join table linking a restaurant to a style
