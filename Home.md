@@ -1,1 +1,1 @@
-Welcome to the zelpfullstack wiki!
+Welcome to the Zelp wiki!
