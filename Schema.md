@@ -9,3 +9,19 @@
 | `session_token`   | string   | not null, indexed, unique |
 | `password_digest` | string   | not null                  |
 
+* index on email, unique: true
+* index on session_token, unique: true
+
+## `restaurant`
+
+| **column name** | **type** | **details**           |
+|-----------------|----------|-----------------------|
+| `id`            | integer  | not null, primary key |
+| `name`          | string   | not null              |
+| `state`         | string   | not null              |
+| `zip`           | number   | not null              |
+| `address`       | string   | not null              |
+| `city`          | string   | not null              |
+| `website`       | string   |                       |
+| `average_stars` | float    |                       |
+| `price_range`   | float    | not null              |
