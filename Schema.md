@@ -1,4 +1,5 @@
 `users`
+
 | **column name**   | **type** | **details**               |
 |-------------------|----------|---------------------------|
 | `id`              | integer  | not null, primary key     |
