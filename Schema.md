@@ -25,3 +25,10 @@
 | `website`       | string   |                       |
 | `average_stars` | float    |                       |
 | `price_range`   | float    | not null              |
+
+## `Food Style`
+| **column name** | **type** | **details**           |
+|-----------------|----------|-----------------------|
+| `restaurant_id` | integer  | not null, foreign key |
+| `style`         | string   | not null, unique      |
+* index on style, unique: true
