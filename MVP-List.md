@@ -18,4 +18,4 @@ Zelp, a clone of Yelp. Find ratings of restaurants located in the Bay Area.
 1. Map
     * 1 days - 03/07/19
 1. A production README
-    * 0.5 days - 03/05/19
+    * 0.5 days - 03/08/19
