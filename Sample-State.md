@@ -12,19 +12,23 @@ Example Redux store shape
         address: '823 Steak Drive',
         city: 'San Francisco',
         website: 'https://www.steaksrus.com',
-        average_stars: '4.5',
-        price_range: '3.4'
+        averageStars: '4.5',
+        priceRange: '3.4',
+        lat: '37.775769',
+        lng: '-122.434960'
       },
       2: {
         id: 2,
         name: 'Plants R Us',
         state: 'CA',
-        zip: 94522,
+        zip: '94522',
         address: '123 Plant Drive',
         city: 'San Jose',
         website: 'https://www.plantsforall.com',
         average_stars: '3.5',
-        price_range: '5.0'
+        price_range: '5.0',
+        lat: '37.775769',
+        lng: '-122.434960'
       }
     },
     styles: {
