@@ -17,6 +17,7 @@ Zelp, a clone of Yelp. Find ratings of restaurants located in the Bay Area.
       * Adequate and appropriate seeds to demonstrate the feature
 1. Business Page
     * 3 days - 03/01/19
+      * CRUD user reviews for a restaurant
       * Adequate styling
       * Smooth, bug-free navigation
       * Adequate and appropriate seeds to demonstrate the feature
