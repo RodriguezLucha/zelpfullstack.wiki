@@ -20,12 +20,12 @@
 | `id`            | integer  | not null, primary key |
 | `name`          | string   | not null              |
 | `state`         | string   | not null              |
-| `zip`           | number   | not null              |
+| `zip`           | integer  | not null              |
 | `address`       | string   | not null              |
 | `city`          | string   | not null              |
 | `website`       | string   |                       |
-| `average_stars` | string   |                       |
-| `price_range`   | string   | not null              |
+| `average_stars` | float    |                       |
+| `price_range`   | float    | not null              |
 
 * has_many reviews
 
@@ -57,3 +57,4 @@
 | `restaurant_id` | integer  | not null, foreign key |
 | `style_id`      | integer  | not null, foreign key |
 * join table linking a restaurant to a style
+* unique restaurant and style pair
