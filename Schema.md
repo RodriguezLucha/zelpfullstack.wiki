@@ -58,3 +58,4 @@
 | `restaurant_id` | integer  | not null, foreign key |
 | `style_id`      | integer  | not null, foreign key |
 * join table linking a restaurant to a style
+* the combination of restaurant_id and style_id is unique since a restaurant can have the style only once.
