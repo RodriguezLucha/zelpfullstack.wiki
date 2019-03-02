@@ -75,6 +75,9 @@ Example Redux store shape
   },
   session: {
     currentUserId: 25
+  },
+  ui: {
+    demo: false
   }
 }
 ```
