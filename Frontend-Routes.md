@@ -15,7 +15,7 @@ The following routes, defined in App, will render components between NavBar and 
   * `Login Form`
 * `/signup` - Sign up for new users
   * `Sign Up Form`
-* `/restaurant/:name` - Core page containing all information for a restaurant including reviews
+* `/restaurant/:id` - Core page containing all information for a restaurant including reviews
   * `RestaurantView`
     * `RestaurantInfo`
     * `RestaurantMap`
