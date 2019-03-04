@@ -3,7 +3,7 @@ Example Redux store shape
 ```js
 {
   entities: {
-    restaurant: {
+    restaurants: {
       1: {
         id: 1,
         name: 'Steaks R Us',
