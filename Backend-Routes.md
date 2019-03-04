@@ -18,7 +18,6 @@
 
 `GET /api/restaurants/:id` - Get full information for a specific restaurant, including reviews
 
-`POST /api/restaurants` - Create a new restaurant
 
 ## Reviews
 
