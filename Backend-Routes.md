@@ -21,8 +21,8 @@
 
 ## Reviews
 
-`POST /api/review` - Create a review for an existing restaurant
+`POST /api/reviews` - Create a review for an existing restaurant
 
-`PATCH /api/review` - Edit a review for an existing restaurant
+`PUT /api/reviews` - Edit a review for an existing restaurant
 
 `DELETE /api/review` - Remove a review for an existing restaurant
