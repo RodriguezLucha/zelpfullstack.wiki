@@ -11,6 +11,7 @@ The following routes, defined in App, will render components between NavBar and 
 
 * `/`
   * `Home` - Splash page
+  * `TopRestaurants` - Part of Splash page
 * `/login` - Login for existing user
   * `Login Form`
 * `/signup` - Sign up for new users
@@ -22,4 +23,4 @@ The following routes, defined in App, will render components between NavBar and 
     * `RestaurantInfo`
     * `RestaurantMap`
     * `Reviews`
-      * `ReviewView`
+* `/restaurant/:id/review` - Create or edit a review for a restaurant
